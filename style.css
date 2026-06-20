@@ -1,0 +1,110 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        -45deg,
+        #ff006e,
+        #8338ec,
+        #3a86ff,
+        #06ffa5
+    );
+
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+.container{
+    width: 600px;
+    padding: 40px;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    text-align: center;
+
+    color: white;
+}
+
+h1{
+    font-size: 55px;
+    font-weight: bold;
+    text-shadow: 0 0 20px white;
+    margin-bottom: 30px;
+}
+
+input{
+    width: 70%;
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    outline: none;
+}
+
+button{
+    padding: 15px 20px;
+    border: none;
+    border-radius: 15px;
+    background: #00e5ff;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+ul{
+    padding: 0;
+    margin-top: 25px;
+}
+
+li{
+    list-style: none;
+    background: rgba(255,255,255,0.2);
+    margin: 12px 0;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+li button{
+    background: #ff1744;
+    color: white;
+    font-size: 18px;
+}
+
+li button:hover{
+    background: #d50000;
+}
